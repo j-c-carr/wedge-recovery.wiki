@@ -43,6 +43,11 @@ If the `--predict` parameter is supplied on runtime, then the model will make pr
 You can save the results of the predictions, along with the all of the corresponding data from the original dataset, by specifying `--save_validation_results` at runtime.
 If the validation results are saved successfully, you should see a message like:
 ```
-Validation results stored successfully!
+Saving predicted_brightness_temp_boxes dataset.
+Saving brightness_temp_boxes as a dataset.
+Saving ionized_boxes as a dataset.
+Saving redshifts as a dataset.
+Saving wedge_filtered_brightness_temp_boxes as a dataset.
+Saving p21c_initial_conditions attribute.
 ``` 
 
