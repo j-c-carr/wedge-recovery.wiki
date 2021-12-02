@@ -34,10 +34,10 @@ Dataset Attributes:
 ```
 
 #### 3. Training the model (optional)
-If the `--train` parameter is supplied on runtime, then a training run will be executed. The loss function and model architecture can be found in `isensee_2017.py`. The training is handled by the `ModelManager` object.
+If the `--train` parameter is supplied on runtime, then a training run will be executed. The loss function and model architecture can be found in `isensee_2017.py`. The training is handled by the `ModelManager` object. 
 
-#### 4. Make predictions (optional)
-If the `--predict` parameter is supplied on runtime, then the model will make predictions on the validation set. This can be done right after a training run, or you may specify pre-trained weights to use by including a location to the model weights (stored in an `h5` file) with the `--old_model_loc` command line argument.
+#### 4. Make predictions
+If the `--predict` parameter is supplied on runtime, then the model will make predictions on the dataset. If the `--train` parameter was supplied during runtime, then the predictions will be made on the validation set only. Otherwise, predictions will be generated for the whole dataset. If the the `--train` parameter is not specified, then you must specify the U-Net's pre-trained weights to use by including a location to the model weights (stored in an `h5` file) with the `--old_model_loc` command line argument during runtime.
 
 #### 5. Save validation results (optional)
 You can save the results of the predictions, along with the all of the corresponding data from the original dataset, by specifying `--save_validation_results` at runtime.
